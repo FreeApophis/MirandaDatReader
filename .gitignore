@@ -1,0 +1,7 @@
+﻿#
+# Ignore Visual Studio temporary files and build results
+#
+
+/.vs
+bin/
+obj/

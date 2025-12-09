@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MirandaDatReader.Autofac/MirandaDatReader.Autofac.csproj" />
+  <Project Path="MirandaDatReader.Test/MirandaDatReader.Test.csproj" Id="ed62523e-9faa-4f3a-98fd-a85a69ce3c12" />
+  <Project Path="MirandaDatReader/MirandaDatReader.csproj" />
+</Solution>
